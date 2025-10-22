@@ -1,10 +1,12 @@
 import { Canvas } from "@react-three/fiber";
+
 import Box from "./threeComponents/Box";
 
 function App() {
   return (
     <div style={{ width: window.innerWidth, height: window.innerHeight }}>
       <Canvas
+        flat
         camera={{
           fov: 75,
           aspect: window.innerWidth / window.innerHeight,
@@ -14,7 +16,7 @@ function App() {
         }}
       >
         <Box />
-        {/* <ambientLight intensity={0.5} color={0xffffff} /> */}
+        <ambientLight intensity={0.5} color={0xffffff} />
       </Canvas>
     </div>
   );

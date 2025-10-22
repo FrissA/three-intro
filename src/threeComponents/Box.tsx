@@ -8,3 +8,11 @@ const Box = () => {
 };
 
 export default Box;
+
+// import { useRef } from 'react';
+// import * as THREE from "three";
+
+// import { useFrame } from '@react-three/fiber';
+
+// useThree
+//  const meshRef = useRef<THREE.Mesh>(null);
