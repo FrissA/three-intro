@@ -44,3 +44,10 @@ renderer.render(scene, camera);
 // }
 
 // renderer.setAnimationLoop(animate);
+
+
+//orbit
+
+
+// import { OrbitControls } from "three/examples/jsm/Addons.js";
+// new OrbitControls( camera, renderer.domElement );
