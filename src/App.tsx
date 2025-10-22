@@ -23,3 +23,10 @@ function App() {
 }
 
 export default App;
+
+// import { GLTFLoader } from "three/examples/jsm/loaders/GLTFLoader.js";
+// const {scene: result} = useLoader(GLTFLoader, "/mateUruguayo.glb");
+// <primitive object={result} position={[2, 0, 0]} />
+
+// import { useGLTF } from "@react-three/drei";
+// const { scene: result } = useGLTF("/mateUruguayo.glb")
